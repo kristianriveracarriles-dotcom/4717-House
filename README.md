@@ -12,14 +12,15 @@
   - `49BSur4717-comparison.blend` — Main unified scene containing all 3 LiDAR scans (17 packed 4K textures), original RoomPlan models, fixed collections, and diagnostic cameras
   - `49BSur4717-bottom-floor-1.blend` — Original untouched single-floor file
 - `3 Renders/` — Diagnostic top-down plan overlays and 3/4 isometric cutaway renders
-- `4 Hand off/` — Reserved for final exported deliverables
+- `4 Hand off/` — Standalone lightweight hand-off deliverable:
+  - `49BSur4717-whole-house.blend` — Clean 2-story architectural model (152 objects, ~679 KB, zero LiDAR bloat)
 
 ## Progress
 
 - [x] **Diagnostic Comparison Scene** — Paired all 3 LiDAR `.glb` scans against their matching RoomPlan `.obj` models with BVH discrepancy metrics and diagnostic renders (`01_*`, `02_*`, `03_*`).
 - [x] **Step 1: Fix `01_Bottom_Floor`** — Rebuilt cleanly under `01_Bottom_Floor_Fixed` (closed patio↔living room gap, straightened kitchen south wall, unified floors at `Z = -0.92 m` and ceilings at `Z = +1.34 m`, de-duplicated walls/openings, rebuilt 7-step lower stair flight + mid-landing).
 - [x] **Step 2: Stitch All Three Floors** — Aligned all three floor anchors into one unified house coordinate system (`04_whole_house_*`).
-- [ ] **Step 3: Clean Up Garage & Top Floor** — Remove duplicate Z-fighting planes/openings, trim oversized wall spikes, and build the final watertight unified architectural model.
+- [x] **Step 3: Clean Up Garage & Top Floor & Align All Structural Axes** — Rebuilt the complete duplicate-free 2-story model under `00_Unified_House_Model` with all 9 shared perimeter and interior structural wall axes stacked flush (`0.000 m`), closed the north stairwell gap, added the garage overhang beam/column and entry porch steps, completed the U-turn staircase (`-0.92 → +1.56 m`), verified renders (`05_unified_house_*`), and exported `4 Hand off/49BSur4717-whole-house.blend`.
 
 ## Applied Floor Anchor Transforms (`49BSur4717-comparison.blend`)
 
