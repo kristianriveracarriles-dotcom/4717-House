@@ -1,0 +1,35 @@
+# 49 B Sur 4717 — 3D House Model & LiDAR Scan Reconstruction
+
+3D architectural reconstruction of **49 B Sur 4717** built from Polycam textured LiDAR scans (`.glb`) and parametric RoomPlan exports (`.obj`) in **Blender 5.3.1**.
+
+## Folder Structure
+
+- `1 Assets/` — Original Polycam exports per floor section:
+  - `49BSur4717-bottom-floor-1/` — Bottom floor (patio, kitchen, living room, bathroom, lower stairs)
+  - `49BSur4717-bottom-floor-2/` — Garage
+  - `49BSur4717-top-floor-1/` — Top floor
+- `2 Production Files/`
+  - `49BSur4717-comparison.blend` — Main unified scene containing all 3 LiDAR scans (17 packed 4K textures), original RoomPlan models, fixed collections, and diagnostic cameras
+  - `49BSur4717-bottom-floor-1.blend` — Original untouched single-floor file
+- `3 Renders/` — Diagnostic top-down plan overlays and 3/4 isometric cutaway renders
+- `4 Hand off/` — Reserved for final exported deliverables
+
+## Progress
+
+- [x] **Diagnostic Comparison Scene** — Paired all 3 LiDAR `.glb` scans against their matching RoomPlan `.obj` models with BVH discrepancy metrics and diagnostic renders (`01_*`, `02_*`, `03_*`).
+- [x] **Step 1: Fix `01_Bottom_Floor`** — Rebuilt cleanly under `01_Bottom_Floor_Fixed` (closed patio↔living room gap, straightened kitchen south wall, unified floors at `Z = -0.92 m` and ceilings at `Z = +1.34 m`, de-duplicated walls/openings, rebuilt 7-step lower stair flight + mid-landing).
+- [x] **Step 2: Stitch All Three Floors** — Aligned all three floor anchors into one unified house coordinate system (`04_whole_house_*`).
+- [ ] **Step 3: Clean Up Garage & Top Floor** — Remove duplicate Z-fighting planes/openings, trim oversized wall spikes, and build the final watertight unified architectural model.
+
+## Applied Floor Anchor Transforms (`49BSur4717-comparison.blend`)
+
+| Anchor | Location `(X, Y, Z)` | Rotation Z |
+|---|---|---|
+| `Anchor_01_Bottom_Floor` | `(0.00, 0.00, 0.00) m` | `0.0°` |
+| `Anchor_02_Bottom_Floor_Garage` | `(6.85, 0.20, 0.30) m` | `180.0°` |
+| `Anchor_03_Top_Floor` | `(3.02, 0.05, 0.50) m` | `-90.0°` |
+
+## Notes
+
+- Blender auto-backup files (`*.blend1`, etc.) and `.DS_Store` are excluded via `.gitignore`.
+- Every tracked file is under 50 MB (`49BSur4717-comparison.blend` is ~40 MB).
