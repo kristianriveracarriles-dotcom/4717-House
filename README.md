@@ -14,7 +14,7 @@
   - `49BSur4717-renovation.blend` — Proposed Airbnb renovation, one collection per phase (see `Renovation Plan.md`)
 - `3 Renders/` — Diagnostic top-down plan overlays and 3/4 isometric cutaway renders
 - `4 Hand off/` — Standalone lightweight hand-off deliverable:
-  - `49BSur4717-whole-house.blend` — Clean 2-story architectural model (152 objects, ~679 KB, zero LiDAR bloat)
+  - `49BSur4717-whole-house.blend` — Clean 2-story architectural model (158 objects, ~1.3 MB, including 22 embedded Ducky 3D Realtime Materials + lighting)
 
 ## Progress
 
@@ -22,7 +22,8 @@
 - [x] **Step 1: Fix `01_Bottom_Floor`** — Rebuilt cleanly under `01_Bottom_Floor_Fixed` (closed patio↔living room gap, straightened kitchen south wall, unified floors at `Z = -0.92 m` and ceilings at `Z = +1.34 m`, de-duplicated walls/openings, rebuilt 7-step lower stair flight + mid-landing).
 - [x] **Step 2: Stitch All Three Floors** — Aligned all three floor anchors into one unified house coordinate system (`04_whole_house_*`).
 - [x] **Step 3: Clean Up Garage & Top Floor & Align All Structural Axes** — Rebuilt the complete duplicate-free 2-story model under `00_Unified_House_Model` with all 9 shared perimeter and interior structural wall axes stacked flush (`0.000 m`), closed the north stairwell gap, added the garage overhang beam/column and entry porch steps, completed the U-turn staircase (`-0.92 → +1.56 m`), verified renders (`05_unified_house_*`), and exported `4 Hand off/49BSur4717-whole-house.blend`.
-- [x] **Step 4: Renovation Proposal** — Five-phase, MXN $500,000 Airbnb design with HDRI lighting, room cameras, renders (`07_renovation_*`) and same-camera before/after pairs (`08_before_after_*`).
+- [x] **Step 4: Existing-Home Ducky 3D Textured Baseline** — Applied **22 asset-marked Ducky 3D Realtime Materials** (`MAT_*`) with metric box-projected UVs (`1.0 UV = 1.0 m`) and per-face shared-wall assignments matching the LiDAR scan photos, plus archviz daylight and interior fill lights (`06_textured_house_*`). Ready for 2027 renovation swaps.
+- [x] **Step 5: Renovation Proposal** — Five-phase, MXN $500,000 Airbnb design with HDRI lighting, room cameras, renders (`07_renovation_*`) and same-camera before/after pairs (`08_before_after_*`).
 
 ## Applied Floor Anchor Transforms (`49BSur4717-comparison.blend`)
 
