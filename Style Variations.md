@@ -2,7 +2,7 @@
 
 Three complete style sets (**9 distinct architectural styles**) built in **Blender 5.3.1** on top of the clean renovation geometry (`2 Production Files/49BSur4717-renovation.blend`), offering alternatives to the original Puebla **"Clay, Lime & Talavera"** baseline (`00_Claude_Talavera`).
 
-![Living and Dining Room — All 9 Styles (Cycles)](3%20Renders/09_styles/comparisons/04_all_9_styles_living_cycles.jpg)
+![Living and Dining Room — All 9 Styles (Nano Banana)](3%20Renders/09_styles/comparisons/09_all_9_styles_living_nano_banana.jpg)
 
 ![Blender 5.3.1 Cycles vs. Nano Banana Enhancement](3%20Renders/09_styles/comparisons/08_cycles_vs_nano_banana_showcase.jpg)
 
@@ -46,16 +46,22 @@ Three complete style sets (**9 distinct architectural styles**) built in **Blend
 
 ---
 
-## Side-by-Side 3×3 Room Grids (All 9 Styles — Blender 5.3.1 Cycles)
+## Side-by-Side 3×3 Room Grids (All 9 Styles)
 
+### Nano Banana Photorealistic Enhancements
+- **Living & Dining Room:** `3 Renders/09_styles/comparisons/09_all_9_styles_living_nano_banana.jpg`
+- **Kitchen:** `3 Renders/09_styles/comparisons/10_all_9_styles_kitchen_nano_banana.jpg`
+- **Courtyard Facade:** `3 Renders/09_styles/comparisons/11_all_9_styles_facade_nano_banana.jpg`
+
+![Kitchen — All 9 Styles (Nano Banana)](3%20Renders/09_styles/comparisons/10_all_9_styles_kitchen_nano_banana.jpg)
+
+![Courtyard Facade — All 9 Styles (Nano Banana)](3%20Renders/09_styles/comparisons/11_all_9_styles_facade_nano_banana.jpg)
+
+### Blender 5.3.1 Cycles Native
 - **Living & Dining Room:** `3 Renders/09_styles/comparisons/04_all_9_styles_living_cycles.jpg`
 - **Kitchen:** `3 Renders/09_styles/comparisons/05_all_9_styles_kitchen_cycles.jpg`
 - **Courtyard Facade:** `3 Renders/09_styles/comparisons/06_all_9_styles_facade_cycles.jpg`
 - **Bedroom A:** `3 Renders/09_styles/comparisons/07_all_9_styles_bedroom_cycles.jpg`
-
-![Kitchen — All 9 Styles (Cycles)](3%20Renders/09_styles/comparisons/05_all_9_styles_kitchen_cycles.jpg)
-
-![Courtyard Facade — All 9 Styles (Cycles)](3%20Renders/09_styles/comparisons/06_all_9_styles_facade_cycles.jpg)
 
 ---
 
@@ -71,8 +77,8 @@ Three complete style sets (**9 distinct architectural styles**) built in **Blend
 
 ---
 
-## Render Coverage Notes
+## Render Coverage
 
 - **Native Blender 5.3.1 Cycles (`3 Renders/09_styles/cycles/`):** **36 / 36 complete** (`9 styles × 4 hero views`: `01_facade_court`, `03_living`, `05_kitchen`, `08_bedroom_A`).
-- **Nano Banana Enhanced (`3 Renders/09_styles/nano_banana/`):** **14 / 27 complete** (`1A` ×3, `1B` ×3, `1C` ×3, `2A` ×3, `2B` facade + living). The remaining 13 views (`2B` kitchen, `2C` ×3, `3A` ×3, `3B` ×3, `3C` ×3) paused when the `gemini-nano-banana-3` quota window was reached (~4h45m reset) and can be generated in a follow-up pass using the already-rendered Cycles base images.
-- Every overview board clearly labels each image tile (`Nano Banana` vs. `Cycles`).
+- **Nano Banana Enhanced (`3 Renders/09_styles/nano_banana/`):** **27 / 27 complete** (`9 styles × 3 views`: `01_facade_court`, `03_living`, `05_kitchen`).
+- **Comparison & Overview Boards (`3 Renders/09_styles/comparisons/`):** **11 / 11 complete** (3 set overviews, 4 Cycles 3×3 grids, 1 Cycles-vs-Nano-Banana showcase, and 3 Nano Banana 3×3 grids).
