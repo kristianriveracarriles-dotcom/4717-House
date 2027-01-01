@@ -77,8 +77,37 @@ Three complete style sets (**9 distinct architectural styles**) built in **Blend
 
 ---
 
+## Stairwell Update: Wooden *Barandal* & Existing Pink Marble (*Mármol Rosa*)
+
+Applied directly to all **10 scenes** in `2 Production Files/49BSur4717-style-variations.blend` while keeping every style's original palette untouched so you can evaluate pink marble compatibility directly:
+
+- **Opened upstairs hall/stair wall:** Trimmed `UH_03_W_Stair_East` south of the bathroom (`Y = 1.27–2.68 m`), keeping the bathroom west wall (`Y = 2.68–4.17 m`) intact, extended the roof-step bulkhead (`R0_Hall_step_wall_above_stairs`) to `Y = 2.685 m`, and rebuilt `R0_Hall_plaster_over_tile_face` as a clean 8-vertex plaster wrap (removing the vertical coplanar corner seam).
+- **Wooden *barandal*:** Rebuilt `R5_Guard_rail_stairwell` (`1,208` verts / `1,306` polys) as an all-wood balustrade using each scene's native wood species (`*_oak` slot) with stepped-cap newel posts, bottom shoe rails, profiled top handrails, vertical square balusters, and an inner upper-flight divider.
+- **Pink marble staircase:** Created procedural `MAT_Stairs_Pink_Marble` (*mármol rosa* — soft blush-pink base with ivory mineral clouds and delicate dusty-rose veining) and assigned it via `OBJECT` material slots to all 40 stair objects (`Lower_Flight`, `Mid_Landing`, `Upper_Landing`, `Upper_Flight` across all 10 scenes).
+
+### Top 6 Favorite Styles — Core Rooms Comparison Boards
+
+- **Dining & Living Room (with Pink Marble Stairs):** `3 Renders/09_styles/comparisons/12_top6_04_dining_cycles.jpg`
+- **Upstairs Hall & Wooden *Barandal*:** `3 Renders/09_styles/comparisons/13_top6_14_hall_top_cycles.jpg`
+- **Ground Floor Bathroom:** `3 Renders/09_styles/comparisons/14_top6_06_bath_ground_cycles.jpg`
+- **Back Patio & Courtyard:** `3 Renders/09_styles/comparisons/15_top6_07_patio_cycles.jpg`
+- **Bedroom A (Primary Upper):** `3 Renders/09_styles/comparisons/16_top6_08_bedroom_A_cycles.jpg`
+- **Back Bedroom:** `3 Renders/09_styles/comparisons/17_top6_10_bedroom_back_cycles.jpg`
+- **Upstairs Lounge & Study:** `3 Renders/09_styles/comparisons/18_top6_11_lounge_cycles.jpg`
+- **Front Bedroom:** `3 Renders/09_styles/comparisons/19_top6_12_bedroom_front_cycles.jpg`
+- **Upstairs Bathroom:** `3 Renders/09_styles/comparisons/20_top6_13_bath_top_cycles.jpg`
+- **Nano Banana Completed Showcase (12 / 54 new core-room renders):** `3 Renders/09_styles/comparisons/21_top6_nano_banana_completed_showcase.jpg`
+
+![Dining & Living Room — Top 6 Styles with Pink Marble Stairs](3%20Renders/09_styles/comparisons/12_top6_04_dining_cycles.jpg)
+
+![Upstairs Hall & Wooden Barandal — Top 6 Styles](3%20Renders/09_styles/comparisons/13_top6_14_hall_top_cycles.jpg)
+
+![New Core-Room Nano Banana Showcase (12 / 54)](3%20Renders/09_styles/comparisons/21_top6_nano_banana_completed_showcase.jpg)
+
+---
+
 ## Render Coverage
 
-- **Native Blender 5.3.1 Cycles (`3 Renders/09_styles/cycles/`):** **36 / 36 complete** (`9 styles × 4 hero views`: `01_facade_court`, `03_living`, `05_kitchen`, `08_bedroom_A`).
-- **Nano Banana Enhanced (`3 Renders/09_styles/nano_banana/`):** **27 / 27 complete** (`9 styles × 3 views`: `01_facade_court`, `03_living`, `05_kitchen`).
-- **Comparison & Overview Boards (`3 Renders/09_styles/comparisons/`):** **11 / 11 complete** (3 set overviews, 4 Cycles 3×3 grids, 1 Cycles-vs-Nano-Banana showcase, and 3 Nano Banana 3×3 grids).
+- **Native Blender 5.3.1 Cycles (`3 Renders/09_styles/cycles/`):** **84 complete** (original `36` hero renders + `48` new core-room renders across your 6 favorite styles: `S1A`, `S1B`, `S2B`, `S3A`, `S3B`, `S3C` × `04_dining`, `06_bath_ground`, `07_patio`, `10_bedroom_back`, `11_lounge`, `12_bedroom_front`, `13_bath_top`, `14_hall_top`; existing `08_bedroom_A` reused).
+- **Nano Banana Enhanced (`3 Renders/09_styles/nano_banana/`):** **39 complete** (original `27` hero renders + `12` new core-room renders for `S1A_Mexican_Contemporary` and `S1B_Japandi_Minimalist` across `04_dining`, `14_hall_top`, `06_bath_ground`, `07_patio`, `08_bedroom_A`, and `10_bedroom_back`). **42 remaining** core-room Nano Banana renders are paused due to `HTTP 429 RESOURCE_EXHAUSTED` quota reset (`~4h40m` from probe).
+- **Comparison & Overview Boards (`3 Renders/09_styles/comparisons/`):** **21 complete** (11 original boards + 9 Top-6 core-room Cycles 3×2 boards + 1 Nano Banana 12-render showcase board).
